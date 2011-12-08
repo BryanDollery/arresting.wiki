@@ -1,1 +1,1 @@
-Welcome to the restler wiki!
+See the [Version History](https://github.com/danwrong/restler/wiki/Version-History)
