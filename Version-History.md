@@ -1,3 +1,6 @@
+### 2.0.0
+more details soon
+
 ### 0.2.2
 * now requires 'util' over 'sys'
 * fixed issue [47](https://github.com/danwrong/restler/issues/47) "Uncaught, unspecified 'error' event" when there is no error handler available
