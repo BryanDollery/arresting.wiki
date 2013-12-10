@@ -1,5 +1,15 @@
+### 3.0.0
+* Now using [node-querystring](https://github.com/visionmedia/node-querystring) instead of node core qs to support nesting
+* Fixed redirect handling for HTTP status code 303
+* Changed EventEmitter inherits to Node0.10 style
+* Added support for auth without password
+* Updates to tests and documentation
+* Now using the latest dependencies
+* Supports version 0.10.x >
+
 ### 2.0.0
-more details soon
+* Fixes to how errors were omitted
+* Supports 0.6.x >
 
 ### 0.2.2
 * now requires 'util' over 'sys'
