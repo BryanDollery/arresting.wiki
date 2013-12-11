@@ -1,3 +1,6 @@
+### 3.0.1
+* Support for timeouts (using options.timeout)
+
 ### 3.0.0
 * Now using [node-querystring](https://github.com/visionmedia/node-querystring) instead of node core qs to support nesting
 * Fixed redirect handling for HTTP status code 303
