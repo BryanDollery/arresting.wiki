@@ -1,5 +1,6 @@
-### 3.0.1
+### 3.1.0
 * Support for timeouts (using options.timeout)
+* Migrated to [iconv-lite](https://github.com/ashtuchkin/iconv-lite) this should make installing on windows painless
 
 ### 3.0.0
 * Now using [node-querystring](https://github.com/visionmedia/node-querystring) instead of node core qs to support nesting
