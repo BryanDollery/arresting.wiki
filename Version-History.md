@@ -1,3 +1,6 @@
+### 3.1.1
+* Allow the callback to error in json parse
+
 ### 3.1.0
 * Support for timeouts (using options.timeout)
 * Migrated to [iconv-lite](https://github.com/ashtuchkin/iconv-lite) this should make installing on windows painless
