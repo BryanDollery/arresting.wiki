@@ -1,1 +1,1 @@
-See the [Version History](https://github.com/danwrong/restler/wiki/Version-History)
+See the [Release Notes](https://github.com/BryanDollery/arresting/wiki/Release-Notes)
